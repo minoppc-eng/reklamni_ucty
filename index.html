@@ -105,7 +105,7 @@ body {
   flex-wrap: wrap;
 }
 .sheet-tab {
-  padding: 13px 30px;
+  padding: 13px 22px;
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 0.9375rem;
   font-weight: 600;
@@ -528,7 +528,7 @@ body {
 /* ── TOC ── */
 .toc-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
   margin-top: 16px;
 }
@@ -627,40 +627,12 @@ body {
     <button class="sheet-tab"        data-tab="google-ads" role="tab">Google Ads</button>
     <button class="sheet-tab"        data-tab="sklik"      role="tab">Sklik</button>
     <button class="sheet-tab"        data-tab="meta-ads"   role="tab">Meta Ads</button>
+    <button class="sheet-tab"        data-tab="ga4"        role="tab">Google Analytics 4</button>
+    <button class="sheet-tab"        data-tab="gtm"        role="tab">GTM</button>
   </div>
 
   <!-- ───── ÚVOD ───── -->
   <div class="sheet-panel active" id="panel-uvod" role="tabpanel">
-
-    <div class="section">
-      <div class="section-title">Návod k založení reklamních účtů</div>
-      <p class="section-desc">Abychom mohli společně rozvinout Váš marketing, je nutné zřídit reklamní účty.</p>
-
-      <div class="setup-steps">
-
-        <div class="setup-step">
-          <div class="step-num">1</div>
-          <div class="step-body">
-            <div class="step-title">Připravte si firemní e-maily</div>
-            <p class="step-desc">Doporučuji si nastavit / založit firemní Gmail, např. s&nbsp;názvem <span class="mono">marketing@vasedomena.com</span>, a firemní e-mail <span class="mono">@vasedomena.cz</span>. Všechny reklamní účty pak zakládejte na tyto adresy — celková správa marketingu bude pro Vás výrazně přehlednější.</p>
-          </div>
-        </div>
-
-        <div class="setup-step">
-          <div class="step-num">2</div>
-          <div class="step-body">
-            <div class="step-title">Připravte firemní a fakturační údaje</div>
-            <p class="step-desc">Budete potřebovat: firemní a fakturační údaje společnosti, IČO, případně DIČ, platební kartu určenou pro reklamu a dokumenty společnosti pro případ ověření firmy (výpis z Justice, výpis za firemní tarif apod.).</p>
-          </div>
-        </div>
-
-      </div>
-
-      <p class="section-desc" style="margin-top: 20px;">Nejvhodnější je, abyste byli vlastníkem všech svých reklamních účtů, fakturačních údajů i&nbsp;historie kampaní. Po založení mi následně pouze udělíte přístup pro jejich správu.</p>
-      <p class="section-desc">Vaše účty budou skrze data i&nbsp;vlastnictví chráněny — nikdo Vám Vaše reklamní účty ani data nevezme.</p>
-    </div>
-
-    <hr class="rule">
 
     <div class="section">
       <div class="section-title">Obsah přehledu</div>
@@ -691,6 +663,18 @@ body {
           <a class="toc-link" href="#" onclick="goTo('meta-ads','sec-meta-nasdilet');return false;">Jak nasdílet účet Meta Ads</a>
         </div>
 
+        <div class="toc-platform">
+          <div class="toc-platform-label">Google Analytics 4</div>
+          <a class="toc-link" href="#" onclick="goTo('ga4','sec-ga4-zalozit');return false;">Jak založit Google Analytics 4</a>
+          <a class="toc-link" href="#" onclick="goTo('ga4','sec-ga4-nasdilet');return false;">Jak nasdílet Google Analytics 4</a>
+        </div>
+
+        <div class="toc-platform">
+          <div class="toc-platform-label">GTM</div>
+          <a class="toc-link" href="#" onclick="goTo('gtm','sec-gtm-zalozit');return false;">Jak založit Google Tag Manager</a>
+          <a class="toc-link" href="#" onclick="goTo('gtm','sec-gtm-nasdilet');return false;">Jak nasdílet účet Google Tag Manager</a>
+        </div>
+
       </div>
 
       <div class="sharing-notice">
@@ -701,10 +685,42 @@ body {
             <div class="sharing-row"><span class="sharing-platform">Google Ads</span><span class="mono email-accent">mino.ppc@gmail.com</span></div>
             <div class="sharing-row"><span class="sharing-platform">Sklik</span><span class="mono email-accent">mino.ppc@seznam.cz</span></div>
             <div class="sharing-row"><span class="sharing-platform">Meta Ads</span><span class="mono email-accent">novakovicmiri@gmail.com</span></div>
+            <div class="sharing-row"><span class="sharing-platform">Google Analytics 4</span><span class="mono email-accent">mino.ppc@gmail.com</span></div>
+            <div class="sharing-row"><span class="sharing-platform">GTM</span><span class="mono email-accent">mino.ppc@gmail.com</span></div>
           </div>
         </div>
       </div>
 
+    </div>
+
+    <hr class="rule">
+
+    <div class="section">
+      <div class="section-title">Návod k založení reklamních účtů</div>
+      <p class="section-desc">Abychom mohli společně rozvinout Váš marketing, je nutné zřídit nebo nasdílet mi Vaše reklamní účty.</p>
+
+      <div class="setup-steps">
+
+        <div class="setup-step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Připravte si firemní e-maily</div>
+            <p class="step-desc">Doporučuji si nastavit / založit firemní Gmail, např. s&nbsp;názvem <span class="mono">marketing@vasedomena.com</span>, a firemní e-mail <span class="mono">@vasedomena.cz</span>. Všechny reklamní účty pak zakládejte na tyto adresy — celková správa marketingu bude pro Vás výrazně přehlednější.</p>
+          </div>
+        </div>
+
+        <div class="setup-step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Připravte firemní a fakturační údaje</div>
+            <p class="step-desc">Budete potřebovat: firemní a fakturační údaje společnosti, IČO, případně DIČ, platební kartu určenou pro reklamu a dokumenty společnosti pro případ ověření firmy (výpis z Justice, výpis za firemní tarif apod.).</p>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="section-desc" style="margin-top: 20px;">Nejvhodnější je, abyste byli vlastníkem všech svých reklamních účtů, fakturačních údajů i&nbsp;historie kampaní. Po založení mi následně pouze udělíte přístup pro jejich správu.</p>
+      <p class="section-desc">Vaše účty budou skrze data i&nbsp;vlastnictví chráněny — nikdo Vám Vaše reklamní účty ani data nevezme.</p>
     </div>
 
   </div><!-- /ÚVOD -->
@@ -1102,6 +1118,188 @@ body {
     </div>
 
   </div><!-- /META ADS -->
+
+  <!-- ───── GOOGLE ANALYTICS 4 ───── -->
+  <div class="sheet-panel" id="panel-ga4" role="tabpanel">
+
+    <div class="section">
+      <div class="section-label">Postup</div>
+      <div class="section-title" id="sec-ga4-zalozit">Jak založit Google Analytics 4</div>
+
+      <div class="guide-steps">
+        <div class="guide-step">
+          <div class="gs-num">1</div>
+          <div class="gs-body">Přejděte na <a class="inline-link" href="https://analytics.google.com/" target="_blank">analytics.google.com</a> a přihlaste se firemním Google účtem.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">2</div>
+          <div class="gs-body">Klikněte na <strong>Začít měřit</strong> (případně vlevo dole na <strong>Administrace → Vytvořit → Účet</strong>).</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">3</div>
+          <div class="gs-body">Jako název účtu zadejte název vaší společnosti a pokračujte.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">4</div>
+          <div class="gs-body">Vytvořte <strong>službu</strong> — pojmenujte ji například podle domény webu. Pečlivě nastavte <strong>časové pásmo (Česko) a měnu (Česká koruna – CZK)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">5</div>
+          <div class="gs-body">Vyplňte informace o firmě (odvětví, velikost) a cíle a odsouhlaste smluvní podmínky.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">6</div>
+          <div class="gs-body">Jako platformu pro sběr dat zvolte <strong>Web</strong>, zadejte adresu svého webu a název datového streamu.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">7</div>
+          <div class="gs-body">Měřicí kód (ID ve tvaru <span class="mono">G-XXXXXXXXXX</span>) zatím nemusíte vkládat na web — nasazení měření a nastavení konverzí připravím za vás, případně ve spolupráci se správcem webu.</div>
+        </div>
+      </div>
+
+      <div class="note" style="margin-top:16px">
+        Podrobný postup najdete v <a class="inline-link" href="https://support.google.com/analytics/answer/9304153?hl=cs" target="_blank">oficiální nápovědě Google Analytics</a>.
+      </div>
+    </div>
+
+    <hr class="rule">
+
+    <div class="section">
+      <div class="section-label">Přístup</div>
+      <div class="section-title" id="sec-ga4-nasdilet">Jak nasdílet Google Analytics 4</div>
+
+      <div class="guide-steps">
+        <div class="guide-step">
+          <div class="gs-num">1</div>
+          <div class="gs-body">Přihlaste se do Google Analytics na adrese <a class="inline-link" href="https://analytics.google.com/" target="_blank">analytics.google.com</a>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">2</div>
+          <div class="gs-body">Vyberte správný účet a službu GA4 vašeho webu.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">3</div>
+          <div class="gs-body">V levém dolním rohu klikněte na ozubené kolečko <strong>Administrátor (Admin)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">4</div>
+          <div class="gs-body">V sekci služby klikněte na <strong>Správa přístupu ke službě (Property access management)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">5</div>
+          <div class="gs-body">V pravém horním rohu klikněte na modré tlačítko <strong>+</strong> a následně na <strong>Přidat uživatele (Add users)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">6</div>
+          <div class="gs-body">Zadejte e-mailovou adresu: <span class="mono email-accent">mino.ppc@gmail.com</span></div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">7</div>
+          <div class="gs-body">Vyberte roli <strong>Editor</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">8</div>
+          <div class="gs-body">Ponechte zaškrtnutou možnost upozornění nového uživatele e-mailem.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">9</div>
+          <div class="gs-body">V pravém horním rohu klikněte na <strong>Přidat (Add)</strong>.</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /GOOGLE ANALYTICS 4 -->
+
+  <!-- ───── GTM ───── -->
+  <div class="sheet-panel" id="panel-gtm" role="tabpanel">
+
+    <div class="section">
+      <div class="section-label">Postup</div>
+      <div class="section-title" id="sec-gtm-zalozit">Jak založit Google Tag Manager</div>
+
+      <div class="guide-steps">
+        <div class="guide-step">
+          <div class="gs-num">1</div>
+          <div class="gs-body">Přejděte na <a class="inline-link" href="https://tagmanager.google.com/" target="_blank">tagmanager.google.com</a> a přihlaste se firemním Google účtem (ideálně stejným jako pro Google Ads a Google Analytics 4).</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">2</div>
+          <div class="gs-body">Klikněte na <strong>Vytvořit účet (Create Account)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">3</div>
+          <div class="gs-body">Jako název účtu zadejte název vaší společnosti a jako zemi zvolte <strong>Česko</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">4</div>
+          <div class="gs-body">Jako název kontejneru zadejte adresu vašeho webu (např. <span class="mono">vasedomena.cz</span>).</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">5</div>
+          <div class="gs-body">Jako cílovou platformu zvolte <strong>Web</strong> a klikněte na <strong>Vytvořit (Create)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">6</div>
+          <div class="gs-body">Odsouhlaste smluvní podmínky Google Tag Manageru.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">7</div>
+          <div class="gs-body">Zobrazí se okno s instalačním kódem GTM (ID ve tvaru <span class="mono">GTM-XXXXXXX</span>). Kód zatím nemusíte vkládat na web — nasazení připravím za vás, případně ve spolupráci se správcem webu.</div>
+        </div>
+      </div>
+
+      <div class="note" style="margin-top:16px">
+        Podrobný postup najdete v <a class="inline-link" href="https://support.google.com/tagmanager/answer/14842164?hl=cs" target="_blank">oficiální nápovědě Google Tag Manager</a>.
+      </div>
+    </div>
+
+    <hr class="rule">
+
+    <div class="section">
+      <div class="section-label">Přístup</div>
+      <div class="section-title" id="sec-gtm-nasdilet">Jak nasdílet účet Google Tag Manager</div>
+
+      <div class="guide-steps">
+        <div class="guide-step">
+          <div class="gs-num">1</div>
+          <div class="gs-body">Přihlaste se do Google Tag Manageru na adrese <a class="inline-link" href="https://tagmanager.google.com/" target="_blank">tagmanager.google.com</a>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">2</div>
+          <div class="gs-body">Vyberte účet a kontejner příslušného webu.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">3</div>
+          <div class="gs-body">V horním menu klikněte na záložku <strong>Administrátor (Admin)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">4</div>
+          <div class="gs-body">Ve sloupci <strong>Účet</strong> klikněte na <strong>Správa uživatelů (User Management)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">5</div>
+          <div class="gs-body">V pravém horním rohu klikněte na modré tlačítko <strong>+</strong> a následně na <strong>Přidat uživatele (Add users)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">6</div>
+          <div class="gs-body">Zadejte e-mailovou adresu: <span class="mono email-accent">mino.ppc@gmail.com</span></div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">7</div>
+          <div class="gs-body">V části <strong>Oprávnění účtu (Account permissions)</strong> ponechte roli <strong>Uživatel (User/Administrator)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">8</div>
+          <div class="gs-body">V části <strong>Oprávnění kontejneru (Container permissions)</strong> vyberte příslušný kontejner webu a nastavte nejvyšší oprávnění <strong>Publikovat (Publish)</strong>.</div>
+        </div>
+        <div class="guide-step">
+          <div class="gs-num">9</div>
+          <div class="gs-body">V pravém horním rohu klikněte na <strong>Pozvat (Invite)</strong>.</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /GTM -->
 
   <!-- Footer -->
   <footer class="footer">
